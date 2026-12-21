@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Sbf</string>
+    <string name="app_icon_description">SBF App-Symbol</string>
+    <string name="training_title">Sportbootführerschein Binnen Motor- und Segelboot</string>
+    <string name="select_section">Wähle einen Fragenbereich:</string>
+    <string name="section_basis">Basisfragen</string>
+    <string name="section_binnen">Spezifische Fragen Binnen</string>
+    <string name="section_segeln">Spezifische Fragen Segeln</string>
+    <string name="source_attribution">Quelle: Fragenkatalog Binnen, Stand 1. August 2023, Wasserstraßen- und Schifffahrtsverwaltung des Bundes, www.elwis.de.</string>
+    <string name="question_progress">Frage %1$d von %2$d</string>
+    <string name="correct_feedback">Richtig!</string>
+    <string name="incorrect_feedback">Leider falsch.</string>
+    <string name="correct_answer">Richtige Antwort:</string>
+    <string name="results_title">Training abgeschlossen</string>
+    <string name="correct_total">Richtig beantwortet: %1$d</string>
+    <string name="incorrect_total">Falsch beantwortet: %1$d</string>
+    <string name="home">Zur Startseite</string>
+    <string name="restart">Erneut trainieren</string>
+    <string name="retry">Wiederholen</string>
+    <string name="loading">Wird geladen …</string>
+    <string name="error_title">Das Training konnte nicht geladen oder gespeichert werden.</string>
+    <string name="image_description">Abbildung zur Frage</string>
+    <string name="inline_symbol_description">Symbol zur Frage</string>
+</resources>

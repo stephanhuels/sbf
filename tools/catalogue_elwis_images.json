@@ -1,0 +1,860 @@
+[
+  {
+    "question": 4,
+    "pdf_asset": "catalogue_images/q004_p03_1.png",
+    "asset": "catalogue_images/elwis_q004_p03_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-06/EinkurzerTon.gif?__blob=normal&v=2",
+    "source_sha256": "3a48cadff84d7c3f07bb55c43c21c025b3f3921e049a74ad6abd3c10a9e8e79d",
+    "source_size": [
+      12,
+      7
+    ]
+  },
+  {
+    "question": 5,
+    "pdf_asset": "catalogue_images/q005_p03_2.png",
+    "asset": "catalogue_images/elwis_q005_p03_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-06/EinlangerTon.gif?__blob=normal&v=2",
+    "source_sha256": "01976a33953b2016fc77f0ca0e1edd3e53068c1fe012764ae059c66e608e4c1e",
+    "source_size": [
+      38,
+      6
+    ]
+  },
+  {
+    "question": 16,
+    "pdf_asset": "catalogue_images/q016_p06_1.png",
+    "asset": "catalogue_images/elwis_q016_p06_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Basisfragen/Schallzeichen-Frage-16.gif?__blob=normal&v=1",
+    "source_sha256": "e5921a47b195a651748009b29dad5428cd0b127c0785acd2805a42826cdf35dd",
+    "source_size": [
+      115,
+      18
+    ]
+  },
+  {
+    "question": 17,
+    "pdf_asset": "catalogue_images/q017_p06_2.png",
+    "asset": "catalogue_images/elwis_q017_p06_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A02.gif?__blob=normal&v=2",
+    "source_sha256": "0465ff3dd62266f2aa9fa0dd4e169e2d51dc911e033266706ce6e5f20b45afdc",
+    "source_size": [
+      60,
+      89
+    ]
+  },
+  {
+    "question": 18,
+    "pdf_asset": "catalogue_images/q018_p06_3.png",
+    "asset": "catalogue_images/elwis_q018_p06_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A04.gif?__blob=normal&v=2",
+    "source_sha256": "f714e96a8ecb302a1c46db2a3ccc157753e8d711f10da4976adf4825a325822e",
+    "source_size": [
+      60,
+      91
+    ]
+  },
+  {
+    "question": 19,
+    "pdf_asset": "catalogue_images/q019_p07_1.png",
+    "asset": "catalogue_images/elwis_q019_p07_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A04a.gif?__blob=normal&v=2",
+    "source_sha256": "0d1bdfe6eeb06c718503ef185f7a1ca30f97985147799a2c81bcb61ffaf1f471",
+    "source_size": [
+      60,
+      61
+    ]
+  },
+  {
+    "question": 20,
+    "pdf_asset": "catalogue_images/q020_p07_2.png",
+    "asset": "catalogue_images/elwis_q020_p07_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Einschraenkungszeichen-C5.gif?__blob=normal&v=2",
+    "source_sha256": "3b0750e8852929bafbcc41d3e857a38362952e85da48e177f241d939fd066e55",
+    "source_size": [
+      91,
+      60
+    ]
+  },
+  {
+    "question": 21,
+    "pdf_asset": "catalogue_images/q021_p07_3.png",
+    "asset": "catalogue_images/elwis_q021_p07_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Gebotszeichen-B05.gif?__blob=normal&v=2",
+    "source_sha256": "aa54626f17e73c665e1662a1166f092137f55bff7153067bc3d5f8f99837d477",
+    "source_size": [
+      60,
+      61
+    ]
+  },
+  {
+    "question": 22,
+    "pdf_asset": "catalogue_images/q022_p08_1.png",
+    "asset": "catalogue_images/elwis_q022_p08_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A06.gif?__blob=normal&v=2",
+    "source_sha256": "470bc00863df15f51c56a4992511420c74a38c78c723c0aabdfdfeb88811b26c",
+    "source_size": [
+      60,
+      91
+    ]
+  },
+  {
+    "question": 23,
+    "pdf_asset": "catalogue_images/q023_p08_2.png",
+    "asset": "catalogue_images/elwis_q023_p08_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A07.gif?__blob=normal&v=2",
+    "source_sha256": "71666c19bebef57a70d1ef770b4f66b88644b2bdf7b242ad801b4682266dbe0b",
+    "source_size": [
+      60,
+      60
+    ]
+  },
+  {
+    "question": 23,
+    "pdf_asset": "catalogue_images/q023_p08_3.png",
+    "asset": "catalogue_images/elwis_q023_p08_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A05.gif?__blob=normal&v=2",
+    "source_sha256": "5924a91864a746ae00820b645d47e2505df5019258d195801921011e062b20fb",
+    "source_size": [
+      60,
+      60
+    ]
+  },
+  {
+    "question": 24,
+    "pdf_asset": "catalogue_images/q024_p09_1.png",
+    "asset": "catalogue_images/elwis_q024_p09_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Schild-10.gif?__blob=normal&v=2",
+    "source_sha256": "872f6247bb812be061abe2fccac0175e4e125c388d611771d58bf3f1955b7f86",
+    "source_size": [
+      60,
+      82
+    ]
+  },
+  {
+    "question": 25,
+    "pdf_asset": "catalogue_images/q025_p09_2.png",
+    "asset": "catalogue_images/elwis_q025_p09_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E17.gif?__blob=normal&v=2",
+    "source_sha256": "b52bc8881bb2d3f8b4e14749351740520c45e3a75357cc858c82d4d64ceda054",
+    "source_size": [
+      62,
+      62
+    ]
+  },
+  {
+    "question": 25,
+    "pdf_asset": "catalogue_images/q025_p09_3.png",
+    "asset": "catalogue_images/elwis_q025_p09_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E22.gif?__blob=normal&v=2",
+    "source_sha256": "dc77a13b7cdc39d680fe4c24becea9da491bb5936ac73e9bdb1940cf60aba19c",
+    "source_size": [
+      60,
+      58
+    ]
+  },
+  {
+    "question": 26,
+    "pdf_asset": "catalogue_images/q026_p09_4.png",
+    "asset": "catalogue_images/elwis_q026_p09_4.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E11.gif?__blob=normal&v=2",
+    "source_sha256": "175f60af04004fd8becb323d8d0aa33ee567bafe74be9dc64b91f5817dda4090",
+    "source_size": [
+      60,
+      91
+    ]
+  },
+  {
+    "question": 27,
+    "pdf_asset": "catalogue_images/q027_p10_1.png",
+    "asset": "catalogue_images/elwis_q027_p10_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A01-Tafeln.gif?__blob=normal&v=2",
+    "source_sha256": "193d132d62804de2d7fe9bbfbbfa7cba72c6a78f5698a03866d79f6cfeda7b90",
+    "source_size": [
+      60,
+      42
+    ]
+  },
+  {
+    "question": 28,
+    "pdf_asset": "catalogue_images/q028_p10_2.png",
+    "asset": "catalogue_images/elwis_q028_p10_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A19aa.gif?__blob=normal&v=2",
+    "source_sha256": "129556f5e373f7c03170fcda2e41b030a7d19dfc1be51708249549040b704984",
+    "source_size": [
+      82,
+      36
+    ]
+  },
+  {
+    "question": 29,
+    "pdf_asset": "catalogue_images/q029_p10_3.png",
+    "asset": "catalogue_images/elwis_q029_p10_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A19d.gif?__blob=normal&v=2",
+    "source_sha256": "f165c223175b70d7cfb2125f922811aa7ee92312b0ef4ad827c7960a77429e89",
+    "source_size": [
+      35,
+      86
+    ]
+  },
+  {
+    "question": 30,
+    "pdf_asset": "catalogue_images/q030_p11_1.png",
+    "asset": "catalogue_images/elwis_q030_p11_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Seeschifffahrtsrecht/SeeSchStrO/Anlagen/Anlage-I/Gebotszeichen-A23bb.gif?__blob=normal&v=2",
+    "source_sha256": "92d01e53d842d1544bab954753b9773f9964d71ff8f5fbc16170a98ef2ff18b7",
+    "source_size": [
+      84,
+      35
+    ]
+  },
+  {
+    "question": 107,
+    "pdf_asset": "catalogue_images/q107_p30_1.png",
+    "asset": "catalogue_images/elwis_q107_p30_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E057.gif?__blob=normal&v=2",
+    "source_sha256": "3846909e9e69ae78eaccd07b076729d6ec0798d24cfd914088730ec1f0621de7",
+    "source_size": [
+      60,
+      59
+    ]
+  },
+  {
+    "question": 108,
+    "pdf_asset": "catalogue_images/q108_p31_1.png",
+    "asset": "catalogue_images/elwis_q108_p31_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E0512.gif?__blob=normal&v=2",
+    "source_sha256": "6093958e081b4231e59fe56d857723a2e67fd82600c20beaf0634185b7ba56f7",
+    "source_size": [
+      60,
+      61
+    ]
+  },
+  {
+    "question": 108,
+    "pdf_asset": "catalogue_images/q108_p31_2.png",
+    "asset": "catalogue_images/elwis_q108_p31_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E058.gif?__blob=normal&v=2",
+    "source_sha256": "a0bab3bee63477a936a13ed6c74d0a7d6a739d4f90d53b8c02f362410323ba51",
+    "source_size": [
+      60,
+      60
+    ]
+  },
+  {
+    "question": 110,
+    "pdf_asset": "catalogue_images/q110_p31_3.png",
+    "asset": "catalogue_images/elwis_q110_p31_3.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Tafelzeichen-Frage-110.gif?__blob=normal&v=1",
+    "source_sha256": "faee00862a199a944e692d33b9c415383b56c6cdbcebfe4484a475ddbb7c62c3",
+    "source_size": [
+      287,
+      138
+    ]
+  },
+  {
+    "question": 111,
+    "pdf_asset": "catalogue_images/q111_p32_1.png",
+    "asset": "catalogue_images/elwis_q111_p32_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Empfehlungszeichen-D1b-Rhein-Mosel.jpg?__blob=normal&v=2",
+    "source_sha256": "a2099323924a7fbcd1092e87ccd09341218d9aa6d396b178e515fa66555207d5",
+    "source_size": [
+      166,
+      61
+    ]
+  },
+  {
+    "question": 112,
+    "pdf_asset": "catalogue_images/q112_p32_2.png",
+    "asset": "catalogue_images/elwis_q112_p32_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A10.gif?__blob=normal&v=2",
+    "source_sha256": "f9fc83b6d1c8c993585d0671a1c14a911ece389113edcf5bc02c21f9faf336ca",
+    "source_size": [
+      125,
+      75
+    ]
+  },
+  {
+    "question": 113,
+    "pdf_asset": "catalogue_images/q113_p32_3.png",
+    "asset": "catalogue_images/elwis_q113_p32_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Empfehlungszeichen-D2.gif?__blob=normal&v=2",
+    "source_sha256": "3484daa124548378c0d3d63e6c9129fe21c376cd817e6b7894e37c465d74e5a3",
+    "source_size": [
+      125,
+      68
+    ]
+  },
+  {
+    "question": 114,
+    "pdf_asset": "catalogue_images/q114_p33_1.png",
+    "asset": "catalogue_images/elwis_q114_p33_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Tafelzeichen-Frage-114.gif?__blob=normal&v=1",
+    "source_sha256": "8bb005632064469d9ad76fff6aeed5ba96f701caf1d281f3a7888faa2ebac44e",
+    "source_size": [
+      79,
+      76
+    ]
+  },
+  {
+    "question": 115,
+    "pdf_asset": "catalogue_images/q115_p33_2.png",
+    "asset": "catalogue_images/elwis_q115_p33_2.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Tafelzeichen-Frage-115.gif?__blob=normal&v=1",
+    "source_sha256": "3f7ba84e0529a05388ef9cdfde16ea77884c226a1db65ad67640d0ffebac0110",
+    "source_size": [
+      154,
+      79
+    ]
+  },
+  {
+    "question": 116,
+    "pdf_asset": "catalogue_images/q116_p33_3.png",
+    "asset": "catalogue_images/elwis_q116_p33_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A01-Tafeln.gif?__blob=normal&v=2",
+    "source_sha256": "193d132d62804de2d7fe9bbfbbfa7cba72c6a78f5698a03866d79f6cfeda7b90",
+    "source_size": [
+      60,
+      42
+    ]
+  },
+  {
+    "question": 120,
+    "pdf_asset": "catalogue_images/q120_p35_1.png",
+    "asset": "catalogue_images/elwis_q120_p35_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Lichter-Frage-120.gif?__blob=normal&v=1",
+    "source_sha256": "72e07bc009c51faf4c70c47bff66cec11545bf4ba33adf6d0e48cf2228105749",
+    "source_size": [
+      153,
+      103
+    ]
+  },
+  {
+    "question": 121,
+    "pdf_asset": "catalogue_images/q121_p35_2.png",
+    "asset": "catalogue_images/elwis_q121_p35_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-004-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "9659bb1c60edc9bdbdea4eccb459a885eef34b0ea8aa56435c689b0e37edaf05",
+    "source_size": [
+      160,
+      115
+    ]
+  },
+  {
+    "question": 122,
+    "pdf_asset": "catalogue_images/q122_p35_3.png",
+    "asset": "catalogue_images/elwis_q122_p35_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-006-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "d7d535017f3dcba7fc5281cc7f3b7959c6bab1ff487330e4d443e2ee0f82fe2e",
+    "source_size": [
+      160,
+      116
+    ]
+  },
+  {
+    "question": 123,
+    "pdf_asset": "catalogue_images/q123_p36_1.png",
+    "asset": "catalogue_images/elwis_q123_p36_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Lichter-Frage-123.gif?__blob=normal&v=1",
+    "source_sha256": "82ad308ea315ac9d8cc278887ca035d87deda74281be4dbac3e55d123d5d3617",
+    "source_size": [
+      140,
+      91
+    ]
+  },
+  {
+    "question": 124,
+    "pdf_asset": "catalogue_images/q124_p36_2.png",
+    "asset": "catalogue_images/elwis_q124_p36_2.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Lichter-Frage-124.gif?__blob=normal&v=1",
+    "source_sha256": "e6743ded216d7bf88f7868529ae4431b8bc3c194c0a69317d804d2841494a8f2",
+    "source_size": [
+      144,
+      93
+    ]
+  },
+  {
+    "question": 125,
+    "pdf_asset": "catalogue_images/q125_p37_1.png",
+    "asset": "catalogue_images/elwis_q125_p37_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Lichter-Frage-125.gif?__blob=normal&v=1",
+    "source_sha256": "1d746846b1a3fa41b45fbb36ba40e0df6faa1690a4e83467cc99a879eeb0ccf2",
+    "source_size": [
+      137,
+      93
+    ]
+  },
+  {
+    "question": 127,
+    "pdf_asset": "catalogue_images/q127_p37_2.png",
+    "asset": "catalogue_images/elwis_q127_p37_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-027a-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "5047aa18ccbaea0627184aa77af337d473497de4fcac9309ab20570d6c3b3459",
+    "source_size": [
+      160,
+      118
+    ]
+  },
+  {
+    "question": 129,
+    "pdf_asset": "catalogue_images/q129_p38_1.png",
+    "asset": "catalogue_images/elwis_q129_p38_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-028a-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "ce2a259edb4c65fd63481b4600c61f0656d8ef92d6e54b4236683a6e73eb01f3",
+    "source_size": [
+      169,
+      124
+    ]
+  },
+  {
+    "question": 131,
+    "pdf_asset": "catalogue_images/q131_p38_2.png",
+    "asset": "catalogue_images/elwis_q131_p38_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-029a-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "cb7bb17268a9eb6f0fd4511c7cecb63e4f4a46269f864f6bff81b2a08be04a2f",
+    "source_size": [
+      160,
+      121
+    ]
+  },
+  {
+    "question": 132,
+    "pdf_asset": "catalogue_images/q132_p39_1.png",
+    "asset": "catalogue_images/elwis_q132_p39_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-037-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "eca4b991f8d4d8ef5007d9af6520cf28225c1ed84fc311b936ceeccfcc92de57",
+    "source_size": [
+      160,
+      118
+    ]
+  },
+  {
+    "question": 145,
+    "pdf_asset": "catalogue_images/q145_p42_1.png",
+    "asset": "catalogue_images/elwis_q145_p42_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-051-Nacht.gif?__blob=normal&v=2",
+    "source_sha256": "dac131046ff9b6bb30ed16ad035b8b6f11b7de2c94cd467a5bc06dc62365f974",
+    "source_size": [
+      160,
+      115
+    ]
+  },
+  {
+    "question": 146,
+    "pdf_asset": "catalogue_images/q146_p43_1.png",
+    "asset": "catalogue_images/elwis_q146_p43_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-051-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "2641290c6586f8a3fcc2fdc596af24a996da62aa37a3ecb5dd7226c91063f0fc",
+    "source_size": [
+      160,
+      121
+    ]
+  },
+  {
+    "question": 147,
+    "pdf_asset": "catalogue_images/q147_p43_2.png",
+    "asset": "catalogue_images/elwis_q147_p43_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-052-Nacht.gif?__blob=normal&v=2",
+    "source_sha256": "f4c3e3ef0e6106c55f49d9a7cd9d9002d80d8444fdab9784de8dcfce38e1dbe5",
+    "source_size": [
+      160,
+      116
+    ]
+  },
+  {
+    "question": 148,
+    "pdf_asset": "catalogue_images/q148_p43_3.png",
+    "asset": "catalogue_images/elwis_q148_p43_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-052-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "520db46901c14072aba145e194ac67c1750018daff8500d5e65877c7f1457eaa",
+    "source_size": [
+      160,
+      122
+    ]
+  },
+  {
+    "question": 149,
+    "pdf_asset": "catalogue_images/q149_p44_1.png",
+    "asset": "catalogue_images/elwis_q149_p44_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-050a-Nacht.gif?__blob=normal&v=2",
+    "source_sha256": "b4bda852db54abb0a2d3dd5288d3920fe129b96ab6fb28a37ccb77b498fd5ab8",
+    "source_size": [
+      160,
+      115
+    ]
+  },
+  {
+    "question": 150,
+    "pdf_asset": "catalogue_images/q150_p44_2.png",
+    "asset": "catalogue_images/elwis_q150_p44_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-050b-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "d9588151c3019662e0636c2fd91b3365882a6bfa2854645a1bddc3f3185aa8a8",
+    "source_size": [
+      160,
+      117
+    ]
+  },
+  {
+    "question": 151,
+    "pdf_asset": "catalogue_images/q151_p45_1.png",
+    "asset": "catalogue_images/elwis_q151_p45_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-050a-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "feb541d1c4e798388a26c7dc0cab2bbaa3043be95ed50120626c475b6040fbc6",
+    "source_size": [
+      160,
+      117
+    ]
+  },
+  {
+    "question": 152,
+    "pdf_asset": "catalogue_images/q152_p45_2.png",
+    "asset": "catalogue_images/elwis_q152_p45_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-049a-Nacht.gif?__blob=normal&v=2",
+    "source_sha256": "b76d5ef3333d0de846b5dfff5fa2ed353bfd12a06c0e9ffcdfb95ae69e536ea6",
+    "source_size": [
+      160,
+      117
+    ]
+  },
+  {
+    "question": 153,
+    "pdf_asset": "catalogue_images/q153_p46_1.png",
+    "asset": "catalogue_images/elwis_q153_p46_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-049b-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "986a2e3794a490d2046edef8ca385abb02263b37a30bd5216bdbd0bc612e117e",
+    "source_size": [
+      160,
+      117
+    ]
+  },
+  {
+    "question": 154,
+    "pdf_asset": "catalogue_images/q154_p46_2.png",
+    "asset": "catalogue_images/elwis_q154_p46_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-049a-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "b790d2a0e0d8edf18df5c2b5269c675df81decde9e9ff1df6bf8b629b436ab8e",
+    "source_size": [
+      160,
+      116
+    ]
+  },
+  {
+    "question": 155,
+    "pdf_asset": "catalogue_images/q155_p46_3.png",
+    "asset": "catalogue_images/elwis_q155_p46_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-058-Tag.gif?__blob=normal&v=2",
+    "source_sha256": "105463e4d2f094bda9e415097aed3d8afaab203a29fc5a268148d153f391c779",
+    "source_size": [
+      160,
+      122
+    ]
+  },
+  {
+    "question": 155,
+    "pdf_asset": "catalogue_images/q155_p47_1.png",
+    "asset": "catalogue_images/elwis_q155_p47_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-03/Bild-058-Nacht.gif?__blob=normal&v=2",
+    "source_sha256": "781818117e8806c4d226c798fd430ed21d3f278cfbea94bf57f5f0399084913d",
+    "source_size": [
+      160,
+      123
+    ]
+  },
+  {
+    "question": 156,
+    "pdf_asset": "catalogue_images/q156_p47_2.png",
+    "asset": "catalogue_images/elwis_q156_p47_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A01a.gif?__blob=normal&v=2",
+    "source_sha256": "ea1b3ebd6b00298d070fc1f3b4a9597249ebcea7c1c3ab95da0579016ff0dc57",
+    "source_size": [
+      43,
+      43
+    ]
+  },
+  {
+    "question": 157,
+    "pdf_asset": "catalogue_images/q157_p47_3.png",
+    "asset": "catalogue_images/elwis_q157_p47_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A12.gif?__blob=normal&v=2",
+    "source_sha256": "5effc6c4f7cc3c1110362f85c8e47c035e149de064cab9f5696b76c25103bb50",
+    "source_size": [
+      60,
+      59
+    ]
+  },
+  {
+    "question": 162,
+    "pdf_asset": "catalogue_images/q162_p49_1.png",
+    "asset": "catalogue_images/elwis_q162_p49_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Schallsignal-Frage-162.gif?__blob=normal&v=1",
+    "source_sha256": "cf200192e87e8cc1e4a0cd052fca4215deedf5f4c39eb4917ed1e3e803cb8bf6",
+    "source_size": [
+      38,
+      19
+    ]
+  },
+  {
+    "question": 163,
+    "pdf_asset": "catalogue_images/q163_p49_2.png",
+    "asset": "catalogue_images/elwis_q163_p49_2.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Schallsignal-Frage-163.gif?__blob=normal&v=1",
+    "source_sha256": "0251f0fa14be6ff8a9d93e18eeb985e45c0b9178b23bdc8e7979c4be8263397c",
+    "source_size": [
+      51,
+      20
+    ]
+  },
+  {
+    "question": 164,
+    "pdf_asset": "catalogue_images/q164_p49_3.png",
+    "asset": "catalogue_images/elwis_q164_p49_3.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Schallsignal-Frage-164.gif?__blob=normal&v=1",
+    "source_sha256": "7aada14f3ac70f005c96552ffd0a8564c7a33fa12d378fc54bd77386bded5796",
+    "source_size": [
+      56,
+      19
+    ]
+  },
+  {
+    "question": 165,
+    "pdf_asset": "catalogue_images/q165_p49_4.png",
+    "asset": "catalogue_images/elwis_q165_p49_4.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Schallsignal-Frage-165.gif?__blob=normal&v=1",
+    "source_sha256": "f7f9b9e283ad0e44a60a728f0e8f2b5583be4f92f4aea4679e8e05e0d7cabcf5",
+    "source_size": [
+      72,
+      20
+    ]
+  },
+  {
+    "question": 166,
+    "pdf_asset": "catalogue_images/q166_p50_1.png",
+    "asset": "catalogue_images/elwis_q166_p50_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Schallsignal-Frage-166.gif?__blob=normal&v=1",
+    "source_sha256": "9a2e69d8e2c4d52640f646f875173a35ceec41a10aaace8acccfae170a63c18c",
+    "source_size": [
+      71,
+      21
+    ]
+  },
+  {
+    "question": 167,
+    "pdf_asset": "catalogue_images/q167_p50_2.png",
+    "asset": "catalogue_images/elwis_q167_p50_2.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Schallsignal-Frage-167.gif?__blob=normal&v=1",
+    "source_sha256": "a1f6b40cd7f670d995a313eb1f7418c029af2525155ff852dfc7e4eb505b5e58",
+    "source_size": [
+      86,
+      22
+    ]
+  },
+  {
+    "question": 180,
+    "pdf_asset": "catalogue_images/q180_p53_1.png",
+    "asset": "catalogue_images/elwis_q180_p53_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Bild-Frage-180.gif?__blob=normal&v=1",
+    "source_sha256": "5f3184a028d2c77969f2b969f7210b8d63c3fb0ab8e235468a910100bc98c014",
+    "source_size": [
+      177,
+      94
+    ]
+  },
+  {
+    "question": 183,
+    "pdf_asset": "catalogue_images/q183_p54_1.png",
+    "asset": "catalogue_images/elwis_q183_p54_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Bild-Frage-183.gif?__blob=normal&v=1",
+    "source_sha256": "7c43b384c4e57b3d98bbf14975cdbe793d7ab0dcf4cae69bece3f802cba1ded4",
+    "source_size": [
+      170,
+      91
+    ]
+  },
+  {
+    "question": 185,
+    "pdf_asset": "catalogue_images/q185_p55_1.png",
+    "asset": "catalogue_images/elwis_q185_p55_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Bild-Frage-185.gif?__blob=normal&v=1",
+    "source_sha256": "9b9e4296dbae0b9b419bd0898cb456a9511e1344bcd359ca04841867f982a780",
+    "source_size": [
+      162,
+      94
+    ]
+  },
+  {
+    "question": 186,
+    "pdf_asset": "catalogue_images/q186_p55_2.png",
+    "asset": "catalogue_images/elwis_q186_p55_2.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Bild-Frage-186.gif?__blob=normal&v=1",
+    "source_sha256": "fe52092862ea03bce94161e05d043f8869f69e7c54763d5861b3c6e15ffb1311",
+    "source_size": [
+      132,
+      90
+    ]
+  },
+  {
+    "question": 188,
+    "pdf_asset": "catalogue_images/q188_p56_1.png",
+    "asset": "catalogue_images/elwis_q188_p56_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Bild-Frage-188.gif?__blob=normal&v=1",
+    "source_sha256": "07d54760ae0f9d93e53c9370a4b634b53033cd0099aa58b0a8c68bd31eebec5c",
+    "source_size": [
+      145,
+      92
+    ]
+  },
+  {
+    "question": 189,
+    "pdf_asset": "catalogue_images/q189_p56_2.png",
+    "asset": "catalogue_images/elwis_q189_p56_2.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Bild-Frage-189.gif?__blob=normal&v=1",
+    "source_sha256": "b800e925818cc6ea8b0b3b3c8734cf8ea5c9d0c6be2da2d32b78d24bfd21def7",
+    "source_size": [
+      151,
+      92
+    ]
+  },
+  {
+    "question": 192,
+    "pdf_asset": "catalogue_images/q192_p57_1.png",
+    "asset": "catalogue_images/elwis_q192_p57_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Lichter-Frage-192.gif?__blob=normal&v=1",
+    "source_sha256": "60aa54700f7fd00bf94fd3e3c310428681ea62834afcb5f08264fbe61b699325",
+    "source_size": [
+      152,
+      88
+    ]
+  },
+  {
+    "question": 193,
+    "pdf_asset": "catalogue_images/q193_p57_2.png",
+    "asset": "catalogue_images/elwis_q193_p57_2.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Lichter-Frage-192.gif?__blob=normal&v=1",
+    "source_sha256": "60aa54700f7fd00bf94fd3e3c310428681ea62834afcb5f08264fbe61b699325",
+    "source_size": [
+      152,
+      88
+    ]
+  },
+  {
+    "question": 196,
+    "pdf_asset": "catalogue_images/q196_p58_1.png",
+    "asset": "catalogue_images/elwis_q196_p58_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Lichter-Frage-196.gif?__blob=normal&v=1",
+    "source_sha256": "806875ed7a57f845a57d74f616110a263e649e162eb04df92f40f7805d4b5e45",
+    "source_size": [
+      104,
+      87
+    ]
+  },
+  {
+    "question": 198,
+    "pdf_asset": "catalogue_images/q198_p59_1.png",
+    "asset": "catalogue_images/elwis_q198_p59_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Tafelzeichen-Frage-198.gif?__blob=normal&v=1",
+    "source_sha256": "c4e8544e806ee3c985a50f8efc61c3c5df11d44f4b393ade817b4654a15ec846",
+    "source_size": [
+      90,
+      60
+    ]
+  },
+  {
+    "question": 199,
+    "pdf_asset": "catalogue_images/q199_p59_2.png",
+    "asset": "catalogue_images/elwis_q199_p59_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A01-Pfeil.gif?__blob=normal&v=2",
+    "source_sha256": "9228ea5f752823aa6abc261ac99e282506fd05fc58fb22163e6ee8a0101273fc",
+    "source_size": [
+      60,
+      65
+    ]
+  },
+  {
+    "question": 200,
+    "pdf_asset": "catalogue_images/q200_p60_1.png",
+    "asset": "catalogue_images/elwis_q200_p60_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Tafelzeichen-Frage-200.gif?__blob=normal&v=1",
+    "source_sha256": "a0958c9fd901d48e345016c6d150436768f2e292d2bc1b5881045578c5a645eb",
+    "source_size": [
+      86,
+      82
+    ]
+  },
+  {
+    "question": 201,
+    "pdf_asset": "catalogue_images/q201_p60_2.png",
+    "asset": "catalogue_images/elwis_q201_p60_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Gebotszeichen-B08.gif?__blob=normal&v=2",
+    "source_sha256": "0a4af1f5ff49b18203798c159cb333f3fbc2900df87a3a19d3f1d93c0858b94d",
+    "source_size": [
+      60,
+      61
+    ]
+  },
+  {
+    "question": 202,
+    "pdf_asset": "catalogue_images/q202_p60_3.png",
+    "asset": "catalogue_images/elwis_q202_p60_3.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A08.gif?__blob=normal&v=2",
+    "source_sha256": "7c5d9536834be3938a80a87254ffd0184f94e67d83e362e0ef8b807186794079",
+    "source_size": [
+      60,
+      59
+    ]
+  },
+  {
+    "question": 203,
+    "pdf_asset": "catalogue_images/q203_p61_1.png",
+    "asset": "catalogue_images/elwis_q203_p61_1.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E08.gif?__blob=normal&v=2",
+    "source_sha256": "0ed86be3605b615695274a4762f422d6dd955e15cdd2853e043fd5ec109ba4c1",
+    "source_size": [
+      60,
+      61
+    ]
+  },
+  {
+    "question": 204,
+    "pdf_asset": "catalogue_images/q204_p61_2.png",
+    "asset": "catalogue_images/elwis_q204_p61_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Hinweiszeichen-E03.gif?__blob=normal&v=2",
+    "source_sha256": "99ee31976622ffa4a7c4c270cf1ff361e5fc0456b09a470134e77dd399f00aa3",
+    "source_size": [
+      90,
+      60
+    ]
+  },
+  {
+    "question": 243,
+    "pdf_asset": "catalogue_images/q243_p71_1.png",
+    "asset": "catalogue_images/elwis_q243_p71_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Binnen/Bild-Frage-243.gif?__blob=normal&v=1",
+    "source_sha256": "ceaf001284fc98461a340e27023a58cae77f26c64a46df7ea2cb6e7f55ef9030",
+    "source_size": [
+      197,
+      88
+    ]
+  },
+  {
+    "question": 244,
+    "pdf_asset": "catalogue_images/q244_p71_2.png",
+    "asset": "catalogue_images/elwis_q244_p71_2.png",
+    "source": "https://www.elwis.de/DE/Schifffahrtsrecht/Binnenschifffahrtsrecht/Grafiken/Anlage-07/Verbotszeichen-A01-Tafeln.gif?__blob=normal&v=2",
+    "source_sha256": "193d132d62804de2d7fe9bbfbbfa7cba72c6a78f5698a03866d79f6cfeda7b90",
+    "source_size": [
+      60,
+      42
+    ]
+  },
+  {
+    "question": 295,
+    "pdf_asset": "catalogue_images/q295_p84_1.png",
+    "asset": "catalogue_images/elwis_q295_p84_1.png",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Fragenkatalog-Binnen/Spezifische-Fragen-Segeln/Bild-Frage-295.gif?__blob=normal&v=1",
+    "source_sha256": "822034fd93081763b375831a119066dc700cff54d6ced1d2493c45d5115a29d9",
+    "source_size": [
+      186,
+      142
+    ]
+  }
+]

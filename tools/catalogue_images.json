@@ -1,0 +1,938 @@
+[
+  {
+    "page": 3,
+    "question": 4,
+    "answer": null,
+    "rect": [
+      37.02,
+      638.9,
+      9.0,
+      5.22
+    ],
+    "asset": "catalogue_images/q004_p03_1.png"
+  },
+  {
+    "page": 3,
+    "question": 5,
+    "answer": null,
+    "rect": [
+      37.02,
+      398.84,
+      28.5,
+      4.5
+    ],
+    "asset": "catalogue_images/q005_p03_2.png"
+  },
+  {
+    "page": 6,
+    "question": 16,
+    "answer": null,
+    "rect": [
+      37.02,
+      620.84,
+      86.22,
+      13.5
+    ],
+    "asset": "catalogue_images/q016_p06_1.png"
+  },
+  {
+    "page": 6,
+    "question": 17,
+    "answer": null,
+    "rect": [
+      37.02,
+      350.42,
+      45.0,
+      66.72
+    ],
+    "asset": "catalogue_images/q017_p06_2.png"
+  },
+  {
+    "page": 6,
+    "question": 18,
+    "answer": null,
+    "rect": [
+      37.02,
+      78.5,
+      45.0,
+      68.28
+    ],
+    "asset": "catalogue_images/q018_p06_3.png"
+  },
+  {
+    "page": 7,
+    "question": 19,
+    "answer": null,
+    "rect": [
+      37.02,
+      589.22,
+      45.0,
+      45.72
+    ],
+    "asset": "catalogue_images/q019_p07_1.png"
+  },
+  {
+    "page": 7,
+    "question": 20,
+    "answer": null,
+    "rect": [
+      37.02,
+      340.52,
+      68.22,
+      45.0
+    ],
+    "asset": "catalogue_images/q020_p07_2.png"
+  },
+  {
+    "page": 7,
+    "question": 21,
+    "answer": null,
+    "rect": [
+      37.02,
+      91.16,
+      45.0,
+      45.72
+    ],
+    "asset": "catalogue_images/q021_p07_3.png"
+  },
+  {
+    "page": 8,
+    "question": 22,
+    "answer": null,
+    "rect": [
+      37.02,
+      579.32,
+      45.0,
+      68.22
+    ],
+    "asset": "catalogue_images/q022_p08_1.png"
+  },
+  {
+    "page": 8,
+    "question": 23,
+    "answer": null,
+    "rect": [
+      37.02,
+      330.62,
+      45.0,
+      45.0
+    ],
+    "asset": "catalogue_images/q023_p08_2.png"
+  },
+  {
+    "page": 8,
+    "question": 23,
+    "answer": null,
+    "rect": [
+      37.02,
+      260.12,
+      45.0,
+      45.0
+    ],
+    "asset": "catalogue_images/q023_p08_3.png"
+  },
+  {
+    "page": 9,
+    "question": 24,
+    "answer": null,
+    "rect": [
+      37.02,
+      744.5,
+      45.0,
+      61.5
+    ],
+    "asset": "catalogue_images/q024_p09_1.png"
+  },
+  {
+    "page": 9,
+    "question": 25,
+    "answer": null,
+    "rect": [
+      37.02,
+      494.36,
+      46.5,
+      46.5
+    ],
+    "asset": "catalogue_images/q025_p09_2.png"
+  },
+  {
+    "page": 9,
+    "question": 25,
+    "answer": null,
+    "rect": [
+      37.02,
+      425.36,
+      45.0,
+      43.5
+    ],
+    "asset": "catalogue_images/q025_p09_3.png"
+  },
+  {
+    "page": 9,
+    "question": 26,
+    "answer": null,
+    "rect": [
+      37.02,
+      153.44,
+      45.0,
+      68.28
+    ],
+    "asset": "catalogue_images/q026_p09_4.png"
+  },
+  {
+    "page": 10,
+    "question": 27,
+    "answer": null,
+    "rect": [
+      37.02,
+      679.04,
+      45.0,
+      31.5
+    ],
+    "asset": "catalogue_images/q027_p10_1.png"
+  },
+  {
+    "page": 10,
+    "question": 28,
+    "answer": null,
+    "rect": [
+      37.02,
+      448.4,
+      61.5,
+      27.0
+    ],
+    "asset": "catalogue_images/q028_p10_2.png"
+  },
+  {
+    "page": 10,
+    "question": 29,
+    "answer": null,
+    "rect": [
+      37.02,
+      180.26,
+      26.22,
+      64.5
+    ],
+    "asset": "catalogue_images/q029_p10_3.png"
+  },
+  {
+    "page": 11,
+    "question": 30,
+    "answer": null,
+    "rect": [
+      37.02,
+      716.9,
+      63.0,
+      26.22
+    ],
+    "asset": "catalogue_images/q030_p11_1.png"
+  },
+  {
+    "page": 30,
+    "question": 107,
+    "answer": null,
+    "rect": [
+      37.02,
+      152.0,
+      45.0,
+      44.22
+    ],
+    "asset": "catalogue_images/q107_p30_1.png"
+  },
+  {
+    "page": 31,
+    "question": 108,
+    "answer": null,
+    "rect": [
+      37.02,
+      664.82,
+      45.0,
+      45.72
+    ],
+    "asset": "catalogue_images/q108_p31_1.png"
+  },
+  {
+    "page": 31,
+    "question": 108,
+    "answer": null,
+    "rect": [
+      37.02,
+      604.82,
+      45.0,
+      45.0
+    ],
+    "asset": "catalogue_images/q108_p31_2.png"
+  },
+  {
+    "page": 31,
+    "question": 110,
+    "answer": null,
+    "rect": [
+      37.02,
+      115.34,
+      215.22,
+      103.5
+    ],
+    "asset": "catalogue_images/q110_p31_3.png"
+  },
+  {
+    "page": 32,
+    "question": 111,
+    "answer": null,
+    "rect": [
+      37.02,
+      627.02,
+      124.5,
+      45.72
+    ],
+    "asset": "catalogue_images/q111_p32_1.png"
+  },
+  {
+    "page": 32,
+    "question": 112,
+    "answer": null,
+    "rect": [
+      37.02,
+      367.1,
+      93.72,
+      56.22
+    ],
+    "asset": "catalogue_images/q112_p32_2.png"
+  },
+  {
+    "page": 32,
+    "question": 113,
+    "answer": null,
+    "rect": [
+      37.02,
+      112.46,
+      93.72,
+      51.0
+    ],
+    "asset": "catalogue_images/q113_p32_3.png"
+  },
+  {
+    "page": 33,
+    "question": 114,
+    "answer": null,
+    "rect": [
+      37.02,
+      615.74,
+      59.22,
+      57.0
+    ],
+    "asset": "catalogue_images/q114_p33_1.png"
+  },
+  {
+    "page": 33,
+    "question": 115,
+    "answer": null,
+    "rect": [
+      37.02,
+      352.82,
+      115.5,
+      59.28
+    ],
+    "asset": "catalogue_images/q115_p33_2.png"
+  },
+  {
+    "page": 33,
+    "question": 116,
+    "answer": null,
+    "rect": [
+      37.02,
+      117.68,
+      45.0,
+      31.5
+    ],
+    "asset": "catalogue_images/q116_p33_3.png"
+  },
+  {
+    "page": 35,
+    "question": 120,
+    "answer": null,
+    "rect": [
+      37.02,
+      665.9,
+      114.72,
+      77.22
+    ],
+    "asset": "catalogue_images/q120_p35_1.png"
+  },
+  {
+    "page": 35,
+    "question": 121,
+    "answer": null,
+    "rect": [
+      37.02,
+      375.98,
+      120.0,
+      86.28
+    ],
+    "asset": "catalogue_images/q121_p35_2.png"
+  },
+  {
+    "page": 35,
+    "question": 122,
+    "answer": null,
+    "rect": [
+      37.02,
+      85.34,
+      120.0,
+      87.0
+    ],
+    "asset": "catalogue_images/q122_p35_3.png"
+  },
+  {
+    "page": 36,
+    "question": 123,
+    "answer": null,
+    "rect": [
+      37.02,
+      579.32,
+      105.0,
+      68.22
+    ],
+    "asset": "catalogue_images/q123_p36_1.png"
+  },
+  {
+    "page": 36,
+    "question": 124,
+    "answer": null,
+    "rect": [
+      37.02,
+      305.9,
+      108.0,
+      69.72
+    ],
+    "asset": "catalogue_images/q124_p36_2.png"
+  },
+  {
+    "page": 37,
+    "question": 125,
+    "answer": null,
+    "rect": [
+      37.02,
+      736.22,
+      102.72,
+      69.78
+    ],
+    "asset": "catalogue_images/q125_p37_1.png"
+  },
+  {
+    "page": 37,
+    "question": 127,
+    "answer": null,
+    "rect": [
+      37.02,
+      261.8,
+      120.0,
+      88.5
+    ],
+    "asset": "catalogue_images/q127_p37_2.png"
+  },
+  {
+    "page": 38,
+    "question": 129,
+    "answer": null,
+    "rect": [
+      37.02,
+      541.94,
+      126.72,
+      93.0
+    ],
+    "asset": "catalogue_images/q129_p38_1.png"
+  },
+  {
+    "page": 38,
+    "question": 131,
+    "answer": null,
+    "rect": [
+      37.02,
+      65.24,
+      120.0,
+      90.78
+    ],
+    "asset": "catalogue_images/q131_p38_2.png"
+  },
+  {
+    "page": 39,
+    "question": 132,
+    "answer": null,
+    "rect": [
+      37.02,
+      533.84,
+      120.0,
+      88.5
+    ],
+    "asset": "catalogue_images/q132_p39_1.png"
+  },
+  {
+    "page": 42,
+    "question": 145,
+    "answer": null,
+    "rect": [
+      37.02,
+      247.28,
+      120.0,
+      86.28
+    ],
+    "asset": "catalogue_images/q145_p42_1.png"
+  },
+  {
+    "page": 43,
+    "question": 146,
+    "answer": null,
+    "rect": [
+      37.02,
+      715.22,
+      120.0,
+      90.78
+    ],
+    "asset": "catalogue_images/q146_p43_1.png"
+  },
+  {
+    "page": 43,
+    "question": 147,
+    "answer": null,
+    "rect": [
+      37.02,
+      424.58,
+      120.0,
+      87.0
+    ],
+    "asset": "catalogue_images/q147_p43_2.png"
+  },
+  {
+    "page": 43,
+    "question": 148,
+    "answer": null,
+    "rect": [
+      37.02,
+      84.44,
+      120.0,
+      91.5
+    ],
+    "asset": "catalogue_images/q148_p43_3.png"
+  },
+  {
+    "page": 44,
+    "question": 149,
+    "answer": null,
+    "rect": [
+      37.02,
+      514.94,
+      120.0,
+      86.28
+    ],
+    "asset": "catalogue_images/q149_p44_1.png"
+  },
+  {
+    "page": 44,
+    "question": 150,
+    "answer": null,
+    "rect": [
+      37.02,
+      201.02,
+      120.0,
+      87.78
+    ],
+    "asset": "catalogue_images/q150_p44_2.png"
+  },
+  {
+    "page": 45,
+    "question": 151,
+    "answer": null,
+    "rect": [
+      37.02,
+      655.4,
+      120.0,
+      87.72
+    ],
+    "asset": "catalogue_images/q151_p45_1.png"
+  },
+  {
+    "page": 45,
+    "question": 152,
+    "answer": null,
+    "rect": [
+      37.02,
+      318.98,
+      120.0,
+      87.78
+    ],
+    "asset": "catalogue_images/q152_p45_2.png"
+  },
+  {
+    "page": 46,
+    "question": 153,
+    "answer": null,
+    "rect": [
+      37.02,
+      718.22,
+      120.0,
+      87.78
+    ],
+    "asset": "catalogue_images/q153_p46_1.png"
+  },
+  {
+    "page": 46,
+    "question": 154,
+    "answer": null,
+    "rect": [
+      37.02,
+      427.58,
+      120.0,
+      87.0
+    ],
+    "asset": "catalogue_images/q154_p46_2.png"
+  },
+  {
+    "page": 46,
+    "question": 155,
+    "answer": null,
+    "rect": [
+      37.02,
+      132.44,
+      120.0,
+      91.5
+    ],
+    "asset": "catalogue_images/q155_p46_3.png"
+  },
+  {
+    "page": 47,
+    "question": 155,
+    "answer": null,
+    "rect": [
+      37.02,
+      713.72,
+      120.0,
+      92.28
+    ],
+    "asset": "catalogue_images/q155_p47_1.png"
+  },
+  {
+    "page": 47,
+    "question": 156,
+    "answer": null,
+    "rect": [
+      37.02,
+      455.36,
+      32.22,
+      32.22
+    ],
+    "asset": "catalogue_images/q156_p47_2.png"
+  },
+  {
+    "page": 47,
+    "question": 157,
+    "answer": null,
+    "rect": [
+      37.02,
+      207.44,
+      45.0,
+      44.28
+    ],
+    "asset": "catalogue_images/q157_p47_3.png"
+  },
+  {
+    "page": 49,
+    "question": 162,
+    "answer": null,
+    "rect": [
+      37.02,
+      791.48,
+      28.5,
+      14.28
+    ],
+    "asset": "catalogue_images/q162_p49_1.png"
+  },
+  {
+    "page": 49,
+    "question": 163,
+    "answer": null,
+    "rect": [
+      37.02,
+      572.84,
+      38.22,
+      15.0
+    ],
+    "asset": "catalogue_images/q163_p49_2.png"
+  },
+  {
+    "page": 49,
+    "question": 164,
+    "answer": null,
+    "rect": [
+      37.02,
+      354.68,
+      42.0,
+      14.22
+    ],
+    "asset": "catalogue_images/q164_p49_3.png"
+  },
+  {
+    "page": 49,
+    "question": 165,
+    "answer": null,
+    "rect": [
+      37.02,
+      136.04,
+      54.0,
+      15.0
+    ],
+    "asset": "catalogue_images/q165_p49_4.png"
+  },
+  {
+    "page": 50,
+    "question": 166,
+    "answer": null,
+    "rect": [
+      37.02,
+      682.22,
+      53.22,
+      15.72
+    ],
+    "asset": "catalogue_images/q166_p50_1.png"
+  },
+  {
+    "page": 50,
+    "question": 167,
+    "answer": null,
+    "rect": [
+      37.02,
+      462.02,
+      64.5,
+      16.5
+    ],
+    "asset": "catalogue_images/q167_p50_2.png"
+  },
+  {
+    "page": 53,
+    "question": 180,
+    "answer": null,
+    "rect": [
+      37.02,
+      176.0,
+      132.72,
+      70.5
+    ],
+    "asset": "catalogue_images/q180_p53_1.png"
+  },
+  {
+    "page": 54,
+    "question": 183,
+    "answer": null,
+    "rect": [
+      37.02,
+      254.06,
+      127.5,
+      68.22
+    ],
+    "asset": "catalogue_images/q183_p54_1.png"
+  },
+  {
+    "page": 55,
+    "question": 185,
+    "answer": null,
+    "rect": [
+      37.02,
+      551.84,
+      121.5,
+      70.5
+    ],
+    "asset": "catalogue_images/q185_p55_1.png"
+  },
+  {
+    "page": 55,
+    "question": 186,
+    "answer": null,
+    "rect": [
+      37.02,
+      235.7,
+      99.0,
+      67.5
+    ],
+    "asset": "catalogue_images/q186_p55_2.png"
+  },
+  {
+    "page": 56,
+    "question": 188,
+    "answer": null,
+    "rect": [
+      37.02,
+      497.12,
+      108.72,
+      69.0
+    ],
+    "asset": "catalogue_images/q188_p56_1.png"
+  },
+  {
+    "page": 56,
+    "question": 189,
+    "answer": null,
+    "rect": [
+      37.02,
+      224.42,
+      113.22,
+      69.0
+    ],
+    "asset": "catalogue_images/q189_p56_2.png"
+  },
+  {
+    "page": 57,
+    "question": 192,
+    "answer": null,
+    "rect": [
+      37.02,
+      317.78,
+      114.0,
+      66.0
+    ],
+    "asset": "catalogue_images/q192_p57_1.png"
+  },
+  {
+    "page": 57,
+    "question": 193,
+    "answer": null,
+    "rect": [
+      37.02,
+      36.92,
+      114.0,
+      66.0
+    ],
+    "asset": "catalogue_images/q193_p57_2.png"
+  },
+  {
+    "page": 58,
+    "question": 196,
+    "answer": null,
+    "rect": [
+      37.02,
+      170.0,
+      78.0,
+      65.22
+    ],
+    "asset": "catalogue_images/q196_p58_1.png"
+  },
+  {
+    "page": 59,
+    "question": 198,
+    "answer": null,
+    "rect": [
+      37.02,
+      470.84,
+      67.5,
+      45.0
+    ],
+    "asset": "catalogue_images/q198_p59_1.png"
+  },
+  {
+    "page": 59,
+    "question": 199,
+    "answer": null,
+    "rect": [
+      37.02,
+      218.42,
+      45.0,
+      48.78
+    ],
+    "asset": "catalogue_images/q199_p59_2.png"
+  },
+  {
+    "page": 60,
+    "question": 200,
+    "answer": null,
+    "rect": [
+      37.02,
+      711.92,
+      64.5,
+      61.5
+    ],
+    "asset": "catalogue_images/q200_p60_1.png"
+  },
+  {
+    "page": 60,
+    "question": 201,
+    "answer": null,
+    "rect": [
+      37.02,
+      462.5,
+      45.0,
+      45.72
+    ],
+    "asset": "catalogue_images/q201_p60_2.png"
+  },
+  {
+    "page": 60,
+    "question": 202,
+    "answer": null,
+    "rect": [
+      37.02,
+      214.58,
+      45.0,
+      44.28
+    ],
+    "asset": "catalogue_images/q202_p60_3.png"
+  },
+  {
+    "page": 61,
+    "question": 203,
+    "answer": null,
+    "rect": [
+      37.02,
+      727.64,
+      45.0,
+      45.78
+    ],
+    "asset": "catalogue_images/q203_p61_1.png"
+  },
+  {
+    "page": 61,
+    "question": 204,
+    "answer": null,
+    "rect": [
+      37.02,
+      479.0,
+      67.5,
+      45.0
+    ],
+    "asset": "catalogue_images/q204_p61_2.png"
+  },
+  {
+    "page": 71,
+    "question": 243,
+    "answer": null,
+    "rect": [
+      37.02,
+      740.0,
+      147.72,
+      66.0
+    ],
+    "asset": "catalogue_images/q243_p71_1.png"
+  },
+  {
+    "page": 71,
+    "question": 244,
+    "answer": null,
+    "rect": [
+      37.02,
+      504.86,
+      45.0,
+      31.5
+    ],
+    "asset": "catalogue_images/q244_p71_2.png"
+  },
+  {
+    "page": 84,
+    "question": 295,
+    "answer": null,
+    "rect": [
+      37.02,
+      515.84,
+      139.5,
+      106.5
+    ],
+    "asset": "catalogue_images/q295_p84_1.png"
+  }
+]

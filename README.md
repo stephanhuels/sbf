@@ -23,5 +23,9 @@ Sportbootführerschein (SBF)
 
 <img width="288" height="614" alt="image" src="https://github.com/user-attachments/assets/cbce6b83-1fcc-4af6-8d85-4d02c7f5564a" />
 
+<img width="290" height="620" alt="image" src="https://github.com/user-attachments/assets/67a7f277-f723-4b03-b483-6f2530865ec9" />
+
+<img width="290" height="620" alt="image" src="https://github.com/user-attachments/assets/10d8f655-7b5a-4a69-960c-fc5614ac1a13" />
+
 
 

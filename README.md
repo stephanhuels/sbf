@@ -1,5 +1,5 @@
 # SBF
-Sportbootführerschein (SBF)
+Sportbootführerschein
 
 <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/d2ec38b7-70a6-4a9c-9b28-4d4a25787e36" />
 
